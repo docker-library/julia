@@ -129,39 +129,35 @@
     ]
   },
   "rc": {
-    "version": "1.14.0-beta1",
+    "version": "1.14.0-beta2",
     "arches": {
       "amd64": {
-        "url": "https://julialang-s3.julialang.org/bin/linux/x64/1.14/julia-1.14.0-beta1-linux-x86_64.tar.gz",
-        "sha256": "c13cfca1ab9a8682319fb2b9a40106602390d0f7452553f8c0bf22551589101a"
+        "url": "https://julialang-s3.julialang.org/bin/linux/x64/1.14/julia-1.14.0-beta2-linux-x86_64.tar.gz",
+        "sha256": "6f92c296e1f55745fdaadbaf593206ae3d39cf986843a7153a314498257fcc4a"
       },
       "i386": {
-        "url": "https://julialang-s3.julialang.org/bin/linux/x86/1.14/julia-1.14.0-beta1-linux-i686.tar.gz",
-        "sha256": "1ee8ca55c63da5ffc789f2eb4a7069fab0d1db45cceb572ec2192b605882c5ee"
+        "url": "https://julialang-s3.julialang.org/bin/linux/x86/1.14/julia-1.14.0-beta2-linux-i686.tar.gz",
+        "sha256": "d67d8b8493b8d2270d74d3bba3aff45769ecc0520c78fa55299a96700260ecf9"
       },
       "arm64v8": {
-        "url": "https://julialang-s3.julialang.org/bin/linux/aarch64/1.14/julia-1.14.0-beta1-linux-aarch64.tar.gz",
-        "sha256": "3e10c730dfa021ef3a0715b9e9eb3c41b9cd7a0883072f551a5c23641e62ab45"
+        "url": "https://julialang-s3.julialang.org/bin/linux/aarch64/1.14/julia-1.14.0-beta2-linux-aarch64.tar.gz",
+        "sha256": "07e417f14c84b2c327eb393e32c7f117a981163daf86c8d942060e65a0a30fe2"
       },
       "darwin-amd64": {
-        "url": "https://julialang-s3.julialang.org/bin/mac/x64/1.14/julia-1.14.0-beta1-mac64.tar.gz",
-        "sha256": "165326c6684fea5e23323aa96c9b07302e02ad7c164e4abe6d84d9a1dc176176"
+        "url": "https://julialang-s3.julialang.org/bin/mac/x64/1.14/julia-1.14.0-beta2-mac64.tar.gz",
+        "sha256": "29f0ce249393fae09cc1e315ca236c2d5437ef588cd5bee9faa683fa4c9bc4b1"
       },
       "darwin-arm64v8": {
-        "url": "https://julialang-s3.julialang.org/bin/mac/aarch64/1.14/julia-1.14.0-beta1-macaarch64.tar.gz",
-        "sha256": "eedc931e96b0cb805aa619c151135bc8080f568c2f520e86a5aa80d034c9f0a6"
+        "url": "https://julialang-s3.julialang.org/bin/mac/aarch64/1.14/julia-1.14.0-beta2-macaarch64.tar.gz",
+        "sha256": "487e1ca81264d2aaa18e646a44a474805ec928939864fa5c0dfc3809609b5071"
       },
       "windows-amd64": {
-        "url": "https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-beta1-win64.exe",
-        "sha256": "91d2984f7dfa990e7ac500d19f6ff92bb7a210af43dbcc3fca1ba45d291a74de"
-      },
-      "windows-i386": {
-        "url": "https://julialang-s3.julialang.org/bin/winnt/x86/1.14/julia-1.14.0-beta1-win32.exe",
-        "sha256": "35e523648ed799ec7a9d98eb4214255fea64a9f782bbdc65cb1dba7d89b43cb8"
+        "url": "https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-beta2-win64.exe",
+        "sha256": "edcd1f217b2adfd2d4002e9d8440cd64373ef13f198e66c716506a20a31956b7"
       },
       "freebsd-amd64": {
-        "url": "https://julialang-s3.julialang.org/bin/freebsd/x64/1.14/julia-1.14.0-beta1-freebsd-x86_64.tar.gz",
-        "sha256": "781009645483aa17619109934df67f18b2676a2792958aa01575fd64a7ef4b55"
+        "url": "https://julialang-s3.julialang.org/bin/freebsd/x64/1.14/julia-1.14.0-beta2-freebsd-x86_64.tar.gz",
+        "sha256": "0a8ac6dac551456bcf0578d6191f3971ee7b899492d0a73c6fc82066102d697d"
       }
     },
     "variants": [
