@@ -72,6 +72,10 @@
       "freebsd-amd64": {
         "url": "https://julialang-s3.julialang.org/bin/freebsd/x64/1.10/julia-1.10.14-freebsd-x86_64.tar.gz",
         "sha256": "ebbb0cc8d2564f143e166896d97b3284d96911247fcea214182b82650fa51c89"
+      },
+      "windows-i386": {
+        "url": "https://julialang-s3.julialang.org/bin/winnt/x86/1.10/julia-1.10.14-win32.exe",
+        "sha256": "35971725829217e255ff29cb9e789930a2594ed546fad2517f1f5ecf37c1e5b8"
       }
     },
     "variants": [
