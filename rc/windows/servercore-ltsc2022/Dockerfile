@@ -9,9 +9,9 @@ FROM mcr.microsoft.com/windows/servercore:ltsc2022
 # $ProgressPreference: https://github.com/PowerShell/PowerShell/issues/2138#issuecomment-251261324
 SHELL ["powershell", "-Command", "$ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue';"]
 
-ENV JULIA_VERSION 1.14.0-rc1
-ENV JULIA_URL https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-rc1-win64.exe
-ENV JULIA_SHA256 4cb1e697e0329194a7e1b5c8a2c4e255854441440c8925f068a9f65540eb94ee
+ENV JULIA_VERSION 1.14.0-rc2
+ENV JULIA_URL https://julialang-s3.julialang.org/bin/winnt/x64/1.14/julia-1.14.0-rc2-win64.exe
+ENV JULIA_SHA256 7cb18eb44bbe60b0b6fc872393eaefbd11b7e3b66ff817b9ec78cd2fcae65e08
 
 RUN Write-Host ('Downloading {0} ...' -f $env:JULIA_URL); \
 	[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; \
