@@ -23,7 +23,7 @@ ENV PATH $JULIA_PATH/bin:$PATH
 ENV JULIA_GPG 64B779A570972FFF7BFC2B54EAD471E1A1F2C10A
 
 # https://julialang.org/downloads/
-ENV JULIA_VERSION 1.13.5
+ENV JULIA_VERSION 1.13.6
 
 RUN set -eux; \
 	\
@@ -35,20 +35,20 @@ RUN set -eux; \
 	rm -rf /var/lib/apt/lists/*; \
 	\
 # https://julialang.org/downloads/#julia-command-line-version
-# https://julialang-s3.julialang.org/bin/checksums/julia-1.13.5.sha256
+# https://julialang-s3.julialang.org/bin/checksums/julia-1.13.6.sha256
 	arch="$(dpkg --print-architecture)"; \
 	case "$arch" in \
 		'amd64') \
-			url='https://julialang-s3.julialang.org/bin/linux/x64/1.13/julia-1.13.5-linux-x86_64.tar.gz'; \
-			sha256='3e43b510e4174d2cf711d181eeb6980f87116224eac9d8c9a0ec21d6ec8acad1'; \
+			url='https://julialang-s3.julialang.org/bin/linux/x64/1.13/julia-1.13.6-linux-x86_64.tar.gz'; \
+			sha256='5c923112d17f34613af246c216112d613d57d089a0bf7d36675b2b0af18b794d'; \
 			;; \
 		'i386') \
-			url='https://julialang-s3.julialang.org/bin/linux/x86/1.13/julia-1.13.5-linux-i686.tar.gz'; \
-			sha256='7abf934536f59b85cab5644dd7ea3631edd1419217b9cb5a5505c5a9d53161e5'; \
+			url='https://julialang-s3.julialang.org/bin/linux/x86/1.13/julia-1.13.6-linux-i686.tar.gz'; \
+			sha256='eee441c17ce70208b0772a301f3f29cbdecf661d4be3ac07b1dca507e0cb83c5'; \
 			;; \
 		'arm64') \
-			url='https://julialang-s3.julialang.org/bin/linux/aarch64/1.13/julia-1.13.5-linux-aarch64.tar.gz'; \
-			sha256='eba63bd364782ad96fe27444ca9ae2b04f5d09d0fb81dd750404c5176929a21d'; \
+			url='https://julialang-s3.julialang.org/bin/linux/aarch64/1.13/julia-1.13.6-linux-aarch64.tar.gz'; \
+			sha256='f440d9e04dfce9d2126e0332009d91ea9ac7f079b8712b022a2e07b0cdb28e94'; \
 			;; \
 		*) \
 			echo >&2 "error: current architecture ($arch) does not have a corresponding Julia binary release"; \
